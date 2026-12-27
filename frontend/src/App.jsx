@@ -21,7 +21,7 @@ function App() {
 
   useEffect(() => {
     if (user) {
-      fetch('http://127.0.0.1:8000/dishes')
+      fetch('https://twiggy-genie-backend-hxem.onrender.com/dishes')
         .then((res) => res.json())
         .then((data) => setDishes(data.dishes))
     }
@@ -36,7 +36,7 @@ function App() {
 
   async function login() {
     try {
-      const res = await fetch('http://127.0.0.1:8000/api/login', {
+      const res = await fetch('https://twiggy-genie-backend-hxem.onrender.com/api/login', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email, password })
@@ -55,7 +55,7 @@ function App() {
 
   async function signup() {
     try {
-      const res = await fetch('http://127.0.0.1:8000/api/signup', {
+      const res = await fetch('https://twiggy-genie-backend-hxem.onrender.com/api/signup', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -81,7 +81,7 @@ function App() {
     setChatInput('')
 
     try {
-      const res = await fetch('http://127.0.0.1:8000/api/chat', {
+      const res = await fetch('https://twiggy-genie-backend-hxem.onrender.com/api/chat', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
